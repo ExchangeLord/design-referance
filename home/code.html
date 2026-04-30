@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EXCHANGELORD | Brutalist Glass Exchange</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --bg-main: #080a0d;
+            --glass-block: rgba(22, 27, 34, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --glass-border-heavy: rgba(255, 255, 255, 0.25);
+            --accent-amber: #E3B35A;
+            --accent-glow: rgba(227, 179, 90, 0.3);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-main);
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(227, 179, 90, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(227, 179, 90, 0.02) 0%, transparent 50%);
+            color: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        .brutalist-block {
+            background: var(--glass-block);
+            backdrop-filter: blur(20px);
+            border: 2px solid var(--glass-border);
+            border-radius: 0px;}
+        .brutalist-block-heavy {
+            background: var(--glass-block);
+            backdrop-filter: blur(24px);
+            border: 3px solid var(--glass-border-heavy);
+            border-radius: 0px;
+        }
+        .accent-amber-text {
+            color: var(--accent-amber);
+        }
+        .accent-amber-bg {
+            background-color: var(--accent-amber);
+        }
+        .accent-amber-border {
+            border-color: var(--accent-amber);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .fluid-matrix-item:hover {
+            border-color: var(--accent-amber);
+            background: rgba(227, 179, 90, 0.05);
+        }
+        .massive-type {
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 0.9;
+            letter-spacing: -0.05em;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="fixed top-0 left-0 w-full z-50 px-8 py-6">
+<div class="brutalist-block h-16 flex items-center justify-between px-10 max-w-[1400px] mx-auto border-b-4 border-r-4 border-white/10">
+<div class="flex items-center gap-4">
+<span class="text-xl font-extrabold tracking-tighter uppercase">EXCHANGELORD</span>
+</div>
+<nav class="hidden md:flex items-center gap-12">
+<a class="text-xs font-bold uppercase tracking-widest accent-amber-text" href="#">Exchange</a>
+<a class="text-xs font-bold uppercase tracking-widest text-white/40 hover:text-white transition-colors" href="#">Why Me</a>
+<a class="text-xs font-bold uppercase tracking-widest text-white/40 hover:text-white transition-colors" href="#">Processing</a>
+</nav>
+<div class="flex items-center gap-8">
+<a class="brutalist-block px-8 py-2 text-[11px] font-black uppercase tracking-widest border-amber-500/50 text-amber-500 hover:bg-amber-500 hover:text-black transition-all" href="#">
+                Check Status
+            </a>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1440px] mx-auto px-8 pt-40 pb-20 grid grid-cols-12 gap-1">
+<div class="col-span-1 hidden xl:flex flex-col justify-end pb-10">
+<div class="rotate-[-90deg] origin-left whitespace-nowrap">
+<span class="text-[10px] font-black tracking-[0.5em] text-white/20 uppercase">REGULATED LIQUIDITY • 2024</span>
+</div>
+</div>
+<div class="col-span-12 xl:col-span-8">
+<div class="brutalist-block-heavy p-0 overflow-hidden">
+<div class="p-12 border-b-2 border-white/10 bg-white/5">
+<div class="flex justify-between items-start mb-8">
+<span class="text-xs font-black uppercase tracking-[0.4em] text-white/40">Select Source Asset</span>
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 bg-amber-500"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-amber-500">Rate Locked</span>
+</div>
+</div>
+<div class="flex items-end justify-between gap-8">
+<div class="flex-1">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-xs font-black uppercase text-white/40">From</span>
+<div class="flex items-center gap-2 px-3 py-1 bg-white/10 text-[10px] font-bold uppercase">Institutional Grade</div>
+</div>
+<div class="flex items-baseline gap-6">
+<h2 class="massive-type font-black">USDT</h2>
+<span class="material-symbols-outlined text-4xl text-white/20">expand_more</span>
+</div>
+</div>
+<div class="text-right">
+<input class="massive-type font-black bg-transparent border-none text-right focus:ring-0 p-0 w-full outline-none text-amber-500 tabular-nums" type="text" value="50,000.00"/>
+<div class="text-xs font-bold text-white/30 mt-4 uppercase tracking-widest">Available: 1,420,500.00</div>
+</div>
+</div>
+</div>
+<div class="p-1">
+<div class="grid grid-cols-2 md:grid-cols-3 gap-1">
+<div class="fluid-matrix-item brutalist-block p-8 border-white/5 cursor-pointer group transition-all">
+<div class="flex justify-between items-start mb-12">
+<span class="text-4xl font-black group-hover:accent-amber-text transition-colors">BTC</span>
+<span class="text-[10px] font-bold text-white/40 uppercase tracking-widest">Active Pair</span>
+</div>
+<div class="space-y-1">
+<span class="text-[10px] font-bold text-white/30 uppercase tracking-tighter">You Receive</span>
+<div class="text-3xl font-black tabular-nums">0.7761</div>
+</div>
+<div class="mt-8 pt-4 border-t border-white/5 flex justify-between">
+<span class="text-[9px] font-bold text-white/20 uppercase tracking-widest">Rate</span>
+<span class="text-[9px] font-bold text-emerald-500">64,421.20</span>
+</div>
+</div>
+<div class="fluid-matrix-item brutalist-block p-8 border-white/5 cursor-pointer group transition-all">
+<div class="flex justify-between items-start mb-12">
+<span class="text-4xl font-black group-hover:accent-amber-text transition-colors">TRY</span>
+<span class="text-[10px] font-bold text-white/40 uppercase tracking-widest">Fiat Gate</span>
+</div>
+<div class="space-y-1">
+<span class="text-[10px] font-bold text-white/30 uppercase tracking-tighter">You Receive</span>
+<div class="text-3xl font-black tabular-nums">1.6M+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-white/5 flex justify-between">
+<span class="text-[9px] font-bold text-white/20 uppercase tracking-widest">Rate</span>
+<span class="text-[9px] font-bold text-emerald-500">32.24</span>
+</div>
+</div>
+<div class="fluid-matrix-item brutalist-block p-8 border-white/5 cursor-pointer group transition-all">
+<div class="flex justify-between items-start mb-12">
+<span class="text-4xl font-black group-hover:accent-amber-text transition-colors">EUR</span>
+<span class="text-[10px] font-bold text-white/40 uppercase tracking-widest">European</span>
+</div>
+<div class="space-y-1">
+<span class="text-[10px] font-bold text-white/30 uppercase tracking-tighter">You Receive</span>
+<div class="text-3xl font-black tabular-nums">46,250</div>
+</div>
+<div class="mt-8 pt-4 border-t border-white/5 flex justify-between">
+<span class="text-[9px] font-bold text-white/20 uppercase tracking-widest">Rate</span>
+<span class="text-[9px] font-bold text-emerald-500">0.925</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white/5 p-1 border-t-2 border-white/10">
+<button class="w-full py-10 accent-amber-bg text-black font-black text-2xl uppercase tracking-[0.3em] hover:brightness-110 transition-all flex items-center justify-center gap-6 group">
+                    Execute Monolithic Exchange
+                    <span class="material-symbols-outlined font-black group-hover:translate-x-4 transition-transform">arrow_forward_ios</span>
+</button>
+</div>
+</div>
+</div>
+<div class="col-span-12 xl:col-span-3">
+<div class="space-y-1">
+<div class="px-2 mb-4">
+<h3 class="text-xs font-black uppercase tracking-[0.4em] text-white/40">Watchlist</h3>
+</div>
+<div class="brutalist-block p-4 border-white/10 hover:border-amber-500/50 cursor-pointer transition-all flex items-center justify-between">
+<div>
+<div class="text-sm font-black tracking-tight">BTC/TRY</div>
+<div class="text-[9px] font-bold text-white/20 uppercase">Bitcoin</div>
+</div>
+<div class="w-16 h-8">
+<svg class="w-full h-full stroke-emerald-500 fill-none stroke-2" viewBox="0 0 100 40">
+<path d="M0 30 L20 25 L40 35 L60 15 L80 20 L100 5"></path>
+</svg>
+</div>
+<div class="text-right">
+<div class="text-xs font-bold tabular-nums">2.08M</div>
+<div class="text-[9px] font-black text-emerald-500">+2.4%</div>
+</div>
+</div>
+<div class="brutalist-block p-4 border-white/10 hover:border-amber-500/50 cursor-pointer transition-all flex items-center justify-between">
+<div>
+<div class="text-sm font-black tracking-tight">ETH/USD</div>
+<div class="text-[9px] font-bold text-white/20 uppercase">Ethereum</div>
+</div>
+<div class="w-16 h-8">
+<svg class="w-full h-full stroke-rose-500 fill-none stroke-2" viewBox="0 0 100 40">
+<path d="M0 10 L25 15 L50 12 L75 25 L100 30"></path>
+</svg>
+</div>
+<div class="text-right">
+<div class="text-xs font-bold tabular-nums">3,492</div>
+<div class="text-[9px] font-black text-rose-500">-1.8%</div>
+</div>
+</div>
+<div class="brutalist-block p-4 border-white/10 hover:border-amber-500/50 cursor-pointer transition-all flex items-center justify-between">
+<div>
+<div class="text-sm font-black tracking-tight">USDT/TRY</div>
+<div class="text-[9px] font-bold text-white/20 uppercase">Tether</div>
+</div>
+<div class="w-16 h-8">
+<svg class="w-full h-full stroke-emerald-500 fill-none stroke-2" viewBox="0 0 100 40">
+<path d="M0 20 L20 22 L40 18 L60 20 L80 15 L100 12"></path>
+</svg>
+</div>
+<div class="text-right">
+<div class="text-xs font-bold tabular-nums">32.22</div>
+<div class="text-[9px] font-black text-emerald-500">+0.1%</div>
+</div>
+</div>
+<div class="mt-12 p-8 brutalist-block border-white/5 bg-white/[0.02]">
+<p class="text-[10px] leading-relaxed text-white/30 font-bold uppercase tracking-widest">
+                    SYSTEM STATUS: OPTIMAL<br/>
+                    LATENCY: 4.2MS<br/>
+                    LIQUIDITY DEPTH: $50M+
+                </p>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full px-8 pb-12 mt-20">
+<div class="max-w-[1400px] mx-auto brutalist-block p-12 border-white/10 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-2">
+<span class="text-2xl font-black tracking-tighter uppercase mb-6 block">EXCHANGELORD</span>
+<p class="text-[10px] text-white/40 max-w-[400px] leading-loose font-bold uppercase tracking-widest">
+                High-frequency settlement layer for institutional digital assets. Registered with multi-jurisdictional compliance frameworks. Raw data execution.
+            </p>
+</div>
+<div class="space-y-4">
+<h4 class="text-[10px] font-black text-white uppercase tracking-[0.4em]">Infrastructure</h4>
+<ul class="space-y-2">
+<li><a class="text-[10px] font-bold text-white/40 hover:text-amber-500 uppercase tracking-widest transition-colors" href="#">API Protocol</a></li>
+<li><a class="text-[10px] font-bold text-white/40 hover:text-amber-500 uppercase tracking-widest transition-colors" href="#">Security Core</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[10px] font-black text-white uppercase tracking-[0.4em]">Governance</h4>
+<ul class="space-y-2">
+<li><a class="text-[10px] font-bold text-white/40 hover:text-amber-500 uppercase tracking-widest transition-colors" href="#">Legal Matrix</a></li>
+<li><a class="text-[10px] font-bold text-white/40 hover:text-amber-500 uppercase tracking-widest transition-colors" href="#">Privacy Stack</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1400px] mx-auto mt-4 flex justify-between items-center px-4">
+<span class="text-[9px] font-bold text-white/20 uppercase tracking-[0.3em]">© 2024 ELORD GLOBAL OPS.</span>
+<div class="flex gap-8">
+<span class="text-[9px] font-bold text-white/20 uppercase tracking-[0.3em]">Institutional Grade Execution</span>
+</div>
+</div>
+</footer>
+
+</body></html>
